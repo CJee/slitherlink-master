@@ -1,0 +1,5 @@
+{
+  "name": "Slitherlink Master",
+  "description": "A clean, professional Slitherlink puzzle solver. Input your puzzle and watch the logic engine find the single continuous loop solution.",
+  "requestFramePermissions": []
+}
