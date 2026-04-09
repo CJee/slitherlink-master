@@ -605,7 +605,7 @@ export default function App() {
       {/* Footer */}
       <footer className="mt-auto py-8 border-t border-gray-100">
         <div className="max-w-7xl mx-auto px-4 text-center text-gray-400 text-xs uppercase tracking-widest">
-          Logic Puzzle Solver • Built with Precision
+          Slitherlink Puzzle Solver • Built with Love and Precision
         </div>
       </footer>
     </div>
